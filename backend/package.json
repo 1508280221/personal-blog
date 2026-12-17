@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"个人博客后端：Node.js + Express + JSON 文件存储","main":"server.js","name":"blog-backend","scripts":{"dev":"node --watch server.js","start":"node server.js"},"type":"commonjs","version":"1.0.0"}
